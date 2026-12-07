@@ -1,0 +1,4 @@
+DZ verzije 1
+250|2.12.0|2026-12-07|https://github.com/DZAlati/azuriranja-proba/releases/download/p250-2.13.0/DZ.Proba.Licence.Setup.exe|0|1|stara
+250|2.13.0|2026-12-07|https://github.com/DZAlati/azuriranja-proba/releases/download/p250-2.13.0/DZ.Proba.Licence.Setup.exe|95c0fa45921eb19f096cc9f37d2599a3bceaa0b2eb1730888647713b02f7a126|34|nova / sa crtom
+#potpis|bqmD9xdJGslHcRndbaA4/p2/h5mNj7J6CBzmxKDyq9fgRXd92rZohpTGfHK9d6vqQNgXtnyRc6T/N2ovPk0rHw==
